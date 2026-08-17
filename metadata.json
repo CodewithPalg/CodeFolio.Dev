@@ -1,0 +1,7 @@
+{
+  "name": "CodeFolio - Developer Portfolio CMS",
+  "description": "A low-code portfolio builder and CMS for engineers to create, customize, and deploy developer portfolios with live templates, GitHub integration, and AI assistants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
